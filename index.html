@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureStore — Clean Product Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Clean Minimal Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>PureStore</span>
+      </a>
+      <span class="header-tagline">Curated Essentials</span>
+    </div>
+  </header>
+
+  <!-- Main Product Showcase -->
+  <main class="container main-content">
+
+    <!-- Pure CSS Radio Inputs for Category Filtering (Zero JavaScript) -->
+    <input type="radio" name="category" id="cat-all" class="filter-radio" checked>
+    <input type="radio" name="category" id="cat-electronics" class="filter-radio">
+    <input type="radio" name="category" id="cat-home" class="filter-radio">
+    <input type="radio" name="category" id="cat-accessories" class="filter-radio">
+
+    <!-- Clean Page Heading & Filter Bar -->
+    <section class="catalog-header">
+      <div class="catalog-title-group">
+        <h1>Products</h1>
+        <p class="catalog-subtitle">Clean, simple showcase of everyday essentials.</p>
+      </div>
+
+      <nav class="filter-bar" aria-label="Product categories">
+        <label for="cat-all" class="filter-pill">All</label>
+        <label for="cat-electronics" class="filter-pill">Electronics</label>
+        <label for="cat-home" class="filter-pill">Home</label>
+        <label for="cat-accessories" class="filter-pill">Accessories</label>
+      </nav>
+    </section>
+
+    <!-- Product Grid (3 Columns × 2 Rows on Desktop) -->
+    <section class="product-grid" aria-label="Product list">
+
+      <!-- Product 1: Headphones -->
+      <article class="product-card" data-category="electronics">
+        <a href="#product-1" class="product-media" aria-label="View Studio Wireless Headphones">
+          <span class="badge">Bestseller</span>
+          <img src="images/headphones.jpg" alt="Matte black wireless over-ear headphones">
+        </a>
+        <div class="product-info">
+          <span class="product-category">Electronics</span>
+          <h2 class="product-name">
+            <a href="#product-1">Studio Wireless Headphones</a>
+          </h2>
+          <p class="product-rating" aria-label="Rated 4.9 out of 5 from 142 reviews">
+            <span class="stars">&#9733;</span> 4.9 <span class="review-count">(142)</span>
+          </p>
+          <div class="product-price-row">
+            <span class="price-current">&#8377;4,999</span>
+            <span class="price-old">&#8377;5,999</span>
+          </div>
+          <a href="#product-1" class="view-btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Product 2: Smartwatch -->
+      <article class="product-card" data-category="electronics">
+        <a href="#product-2" class="product-media" aria-label="View Horizon Smartwatch">
+          <span class="badge badge-new">New</span>
+          <img src="images/smartwatch.jpg" alt="Silver aluminum smartwatch with charcoal silicone strap">
+        </a>
+        <div class="product-info">
+          <span class="product-category">Electronics</span>
+          <h2 class="product-name">
+            <a href="#product-2">Horizon Smartwatch</a>
+          </h2>
+          <p class="product-rating" aria-label="Rated 4.8 out of 5 from 96 reviews">
+            <span class="stars">&#9733;</span> 4.8 <span class="review-count">(96)</span>
+          </p>
+          <div class="product-price-row">
+            <span class="price-current">&#8377;7,499</span>
+            <span class="price-old">&#8377;8,999</span>
+          </div>
+          <a href="#product-2" class="view-btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Product 3: Ceramic Mug -->
+      <article class="product-card" data-category="home">
+        <a href="#product-3" class="product-media" aria-label="View Sage Ceramic Coffee Mug">
+          <span class="badge badge-sale">-22%</span>
+          <img src="images/coffee-mug.jpg" alt="Matte sage green ceramic coffee mug on a wooden coaster">
+        </a>
+        <div class="product-info">
+          <span class="product-category">Home</span>
+          <h2 class="product-name">
+            <a href="#product-3">Sage Ceramic Coffee Mug</a>
+          </h2>
+          <p class="product-rating" aria-label="Rated 4.8 out of 5 from 184 reviews">
+            <span class="stars">&#9733;</span> 4.8 <span class="review-count">(184)</span>
+          </p>
+          <div class="product-price-row">
+            <span class="price-current">&#8377;699</span>
+            <span class="price-old">&#8377;899</span>
+          </div>
+          <a href="#product-3" class="view-btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Product 4: Desk Lamp -->
+      <article class="product-card" data-category="home">
+        <a href="#product-4" class="product-media" aria-label="View Nordic Oak Desk Lamp">
+          <img src="images/desk-lamp.jpg" alt="Modern matte white and oak wood desk lamp">
+        </a>
+        <div class="product-info">
+          <span class="product-category">Home</span>
+          <h2 class="product-name">
+            <a href="#product-4">Nordic Oak Desk Lamp</a>
+          </h2>
+          <p class="product-rating" aria-label="Rated 4.7 out of 5 from 73 reviews">
+            <span class="stars">&#9733;</span> 4.7 <span class="review-count">(73)</span>
+          </p>
+          <div class="product-price-row">
+            <span class="price-current">&#8377;2,199</span>
+            <span class="price-old">&#8377;2,599</span>
+          </div>
+          <a href="#product-4" class="view-btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Product 5: Leather Backpack -->
+      <article class="product-card" data-category="accessories">
+        <a href="#product-5" class="product-media" aria-label="View Cognac Leather Backpack">
+          <span class="badge">Bestseller</span>
+          <img src="images/backpack.jpg" alt="Cognac brown full-grain leather backpack">
+        </a>
+        <div class="product-info">
+          <span class="product-category">Accessories</span>
+          <h2 class="product-name">
+            <a href="#product-5">Cognac Leather Backpack</a>
+          </h2>
+          <p class="product-rating" aria-label="Rated 4.9 out of 5 from 118 reviews">
+            <span class="stars">&#9733;</span> 4.9 <span class="review-count">(118)</span>
+          </p>
+          <div class="product-price-row">
+            <span class="price-current">&#8377;3,899</span>
+            <span class="price-old">&#8377;4,699</span>
+          </div>
+          <a href="#product-5" class="view-btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Product 6: Polarized Sunglasses -->
+      <article class="product-card" data-category="accessories">
+        <a href="#product-6" class="product-media" aria-label="View Classic Polarized Sunglasses">
+          <span class="badge badge-new">New</span>
+          <img src="images/sunglasses.jpg" alt="Tortoiseshell polarized sunglasses">
+        </a>
+        <div class="product-info">
+          <span class="product-category">Accessories</span>
+          <h2 class="product-name">
+            <a href="#product-6">Classic Polarized Sunglasses</a>
+          </h2>
+          <p class="product-rating" aria-label="Rated 4.6 out of 5 from 89 reviews">
+            <span class="stars">&#9733;</span> 4.6 <span class="review-count">(89)</span>
+          </p>
+          <div class="product-price-row">
+            <span class="price-current">&#8377;1,499</span>
+          </div>
+          <a href="#product-6" class="view-btn">View Details</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Pure CSS Quick-View Product Modals (:target — Zero JavaScript) -->
+
+  <div id="product-1" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
+    <a href="#" class="modal-backdrop" aria-label="Close product preview"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <div class="modal-media">
+        <img src="images/headphones.jpg" alt="Studio Wireless Headphones">
+      </div>
+      <div class="modal-body">
+        <span class="product-category">Electronics</span>
+        <h2 id="modal-title-1">Studio Wireless Headphones</h2>
+        <p class="product-rating"><span class="stars">&#9733;</span> 4.9 <span class="review-count">(142 reviews)</span></p>
+        <div class="product-price-row modal-price">
+          <span class="price-current">&#8377;4,999</span>
+          <span class="price-old">&#8377;5,999</span>
+        </div>
+        <p class="modal-desc">Clean acoustic tuning with active noise cancellation and plush memory-foam ear cushions for all-day comfort.</p>
+        <ul class="spec-list">
+          <li><span>Battery Life</span><strong>Up to 40 hours</strong></li>
+          <li><span>Connectivity</span><strong>Bluetooth 5.3 &amp; USB-C</strong></li>
+          <li><span>Color</span><strong>Matte Black</strong></li>
+        </ul>
+        <p class="stock-status"><span class="stock-dot"></span> In Stock</p>
+        <a href="#" class="close-btn">Back to Products</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="product-2" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-2">
+    <a href="#" class="modal-backdrop" aria-label="Close product preview"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <div class="modal-media">
+        <img src="images/smartwatch.jpg" alt="Horizon Smartwatch">
+      </div>
+      <div class="modal-body">
+        <span class="product-category">Electronics</span>
+        <h2 id="modal-title-2">Horizon Smartwatch</h2>
+        <p class="product-rating"><span class="stars">&#9733;</span> 4.8 <span class="review-count">(96 reviews)</span></p>
+        <div class="product-price-row modal-price">
+          <span class="price-current">&#8377;7,499</span>
+          <span class="price-old">&#8377;8,999</span>
+        </div>
+        <p class="modal-desc">Slim brushed aluminum smartwatch with crisp AMOLED display, heart-rate tracking, and water-resistant build.</p>
+        <ul class="spec-list">
+          <li><span>Display</span><strong>1.43&Prime; AMOLED</strong></li>
+          <li><span>Water Resistance</span><strong>5 ATM</strong></li>
+          <li><span>Strap</span><strong>Charcoal Silicone</strong></li>
+        </ul>
+        <p class="stock-status"><span class="stock-dot"></span> In Stock</p>
+        <a href="#" class="close-btn">Back to Products</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="product-3" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-3">
+    <a href="#" class="modal-backdrop" aria-label="Close product preview"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <div class="modal-media">
+        <img src="images/coffee-mug.jpg" alt="Sage Ceramic Coffee Mug">
+      </div>
+      <div class="modal-body">
+        <span class="product-category">Home</span>
+        <h2 id="modal-title-3">Sage Ceramic Coffee Mug</h2>
+        <p class="product-rating"><span class="stars">&#9733;</span> 4.8 <span class="review-count">(184 reviews)</span></p>
+        <div class="product-price-row modal-price">
+          <span class="price-current">&#8377;699</span>
+          <span class="price-old">&#8377;899</span>
+        </div>
+        <p class="modal-desc">Hand-glazed stoneware mug in a calm matte sage finish, paired with a natural solid wood coaster.</p>
+        <ul class="spec-list">
+          <li><span>Capacity</span><strong>350 ml</strong></li>
+          <li><span>Care</span><strong>Dishwasher Safe</strong></li>
+          <li><span>Includes</span><strong>Mug &amp; Wood Coaster</strong></li>
+        </ul>
+        <p class="stock-status"><span class="stock-dot"></span> In Stock</p>
+        <a href="#" class="close-btn">Back to Products</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="product-4" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-4">
+    <a href="#" class="modal-backdrop" aria-label="Close product preview"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <div class="modal-media">
+        <img src="images/desk-lamp.jpg" alt="Nordic Oak Desk Lamp">
+      </div>
+      <div class="modal-body">
+        <span class="product-category">Home</span>
+        <h2 id="modal-title-4">Nordic Oak Desk Lamp</h2>
+        <p class="product-rating"><span class="stars">&#9733;</span> 4.7 <span class="review-count">(73 reviews)</span></p>
+        <div class="product-price-row modal-price">
+          <span class="price-current">&#8377;2,199</span>
+          <span class="price-old">&#8377;2,599</span>
+        </div>
+        <p class="modal-desc">Minimalist study lamp combining a matte white metal shade with a warm natural oak base and soft warm-white LED glow.</p>
+        <ul class="spec-list">
+          <li><span>Height</span><strong>42 cm</strong></li>
+          <li><span>Light Tone</span><strong>3000K Warm White</strong></li>
+          <li><span>Materials</span><strong>Steel &amp; Solid Oak</strong></li>
+        </ul>
+        <p class="stock-status"><span class="stock-dot"></span> In Stock</p>
+        <a href="#" class="close-btn">Back to Products</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="product-5" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-5">
+    <a href="#" class="modal-backdrop" aria-label="Close product preview"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <div class="modal-media">
+        <img src="images/backpack.jpg" alt="Cognac Leather Backpack">
+      </div>
+      <div class="modal-body">
+        <span class="product-category">Accessories</span>
+        <h2 id="modal-title-5">Cognac Leather Backpack</h2>
+        <p class="product-rating"><span class="stars">&#9733;</span> 4.9 <span class="review-count">(118 reviews)</span></p>
+        <div class="product-price-row modal-price">
+          <span class="price-current">&#8377;3,899</span>
+          <span class="price-old">&#8377;4,699</span>
+        </div>
+        <p class="modal-desc">Structured everyday backpack with a padded 15-inch laptop sleeve, brass zippers, and rich cognac full-grain leather.</p>
+        <ul class="spec-list">
+          <li><span>Laptop Fit</span><strong>Up to 15.6 inches</strong></li>
+          <li><span>Volume</span><strong>18 Liters</strong></li>
+          <li><span>Color</span><strong>Cognac Brown</strong></li>
+        </ul>
+        <p class="stock-status"><span class="stock-dot"></span> In Stock</p>
+        <a href="#" class="close-btn">Back to Products</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="product-6" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-6">
+    <a href="#" class="modal-backdrop" aria-label="Close product preview"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <div class="modal-media">
+        <img src="images/sunglasses.jpg" alt="Classic Polarized Sunglasses">
+      </div>
+      <div class="modal-body">
+        <span class="product-category">Accessories</span>
+        <h2 id="modal-title-6">Classic Polarized Sunglasses</h2>
+        <p class="product-rating"><span class="stars">&#9733;</span> 4.6 <span class="review-count">(89 reviews)</span></p>
+        <div class="product-price-row modal-price">
+          <span class="price-current">&#8377;1,499</span>
+        </div>
+        <p class="modal-desc">Lightweight tortoiseshell acetate frames fitted with UV400 polarized lenses for sharp, glare-free outdoor clarity.</p>
+        <ul class="spec-list">
+          <li><span>Protection</span><strong>UV400 Polarized</strong></li>
+          <li><span>Frame</span><strong>Hand-Polished Acetate</strong></li>
+          <li><span>Color</span><strong>Tortoiseshell</strong></li>
+        </ul>
+        <p class="stock-status"><span class="stock-dot"></span> In Stock</p>
+        <a href="#" class="close-btn">Back to Products</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Clean Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 PureStore &middot; Clean HTML &amp; CSS Product Showcase</p>
+      <p>Designed by Kavya</p>
+    </div>
+  </footer>
+
+</body>
+</html>
